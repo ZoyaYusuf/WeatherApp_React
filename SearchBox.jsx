@@ -9,7 +9,7 @@ export default function SearchBox({ update }) {
     let [error, setError] = useState(false);
 
     const API_URL = "https://api.openweathermap.org/data/2.5/weather";
-    const API_KEY = "7dd9254119e3883de915bd09891a9ff8"
+    const API_KEY = "YOUR_API";
 
     let getWheather = async (city) => {
         try {
